@@ -1,0 +1,12 @@
+# Downloaded habitat data (about 160 MB) - see analysis/README.md for how to download it
+analysis/habitat/
+*.geojson
+
+# Third-party route files (GPS tracks belong to their authors)
+*.gpx
+*.kml
+*.kmz
+
+# Python
+__pycache__/
+*.pyc
